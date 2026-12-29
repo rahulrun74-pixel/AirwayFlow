@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+.streamlit/secrets.toml
+.nextflow*
+work/
+/results/
+/rerun/
+*.rds
+*.RData
+.Rhistory
+trace*.txt
+timeline*.html
+execution_report*.html
+pipeline*.html

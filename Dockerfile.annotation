@@ -1,0 +1,3 @@
+FROM airwayflow:1
+
+RUN Rscript -e 'BiocManager::install(c("org.Hs.eg.db","AnnotationDbi"), ask=FALSE, update=FALSE); library(org.Hs.eg.db); library(AnnotationDbi)'

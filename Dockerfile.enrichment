@@ -1,0 +1,3 @@
+FROM airwayflow:3
+
+RUN Rscript -e 'BiocManager::install(c("clusterProfiler","enrichplot","GO.db","KEGGREST"), ask=FALSE, update=FALSE, Ncpus=2); library(clusterProfiler); library(enrichplot); library(GO.db); library(KEGGREST)'
