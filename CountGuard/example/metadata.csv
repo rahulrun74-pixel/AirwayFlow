@@ -1,0 +1,8 @@
+sample_id,condition
+TRT_low,treated
+TRT_3,treated
+TRT_2,treated
+TRT_1,treated
+CTRL_3,control
+CTRL_2,control
+CTRL_1,control
