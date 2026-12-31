@@ -1,0 +1,7 @@
+{
+  "genes": 400,
+  "samples": 7,
+  "flagged_samples": 1,
+  "low_depth_fraction": 0.25,
+  "zero_fraction": 0.8
+}
