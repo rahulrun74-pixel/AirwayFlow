@@ -1,0 +1,8 @@
+sample_id,condition,library_size,detected_genes,zero_fraction,flag
+CTRL_1,control,25830,400,0.0,OK
+CTRL_2,control,25864,400,0.0,OK
+CTRL_3,control,25788,400,0.0,OK
+TRT_1,treated,33925,398,0.005,OK
+TRT_2,treated,33964,399,0.0025,OK
+TRT_3,treated,34247,400,0.0,OK
+TRT_low,treated,871,251,0.3725,LOW_RELATIVE_DEPTH
